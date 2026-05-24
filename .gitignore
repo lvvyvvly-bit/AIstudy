@@ -1,0 +1,14 @@
+.cursor/
+
+# Python virtual environments（本地重建，不入库）
+venv/
+.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+*.egg-info/
+.env
+.env.*
+*.log

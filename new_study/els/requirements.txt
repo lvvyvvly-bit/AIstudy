@@ -1,0 +1,2 @@
+# Python 3.11 推荐使用官方 pygame（有预编译 wheel）。
+pygame>=2.5.0
